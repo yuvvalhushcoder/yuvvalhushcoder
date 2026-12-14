@@ -2,7 +2,7 @@
 
 I’m a first-year B.Tech CSE (AI) student at Vedam School of Technology and the founder of **[Grind Arena](https://grindarena.vercel.app)**. I build web tools for students and developers. I’m especially interested in frontend internships and accessible interfaces.
 
-[Portfolio source](https://github.com/yuvvalhushcoder/Portfolio) · [LeetCode](https://leetcode.com/u/yuvvalhushcoder/) · [Codeforces](https://codeforces.com/profile/yuvvalbhasin) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yuvvalbham63d)
+[Portfolio](https://yuvvalhushcoder.github.io/Portfolio/) · [Source](https://github.com/yuvvalhushcoder/Portfolio) · [LeetCode](https://leetcode.com/u/yuvvalhushcoder/) · [Codeforces](https://codeforces.com/profile/yuvvalbhasin) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yuvvalbham63d)
 
 ## Selected projects
 
@@ -31,6 +31,8 @@ Compare possible career paths and explore how different choices could shape a fu
 [![GhostMode preview](https://github.com/user-attachments/assets/7feaca66-1e0a-43a8-b1d6-c1c97307779e)](https://ghostmode-nine.vercel.app)
 
 ## Code to explore
+
+[Play Bit by Bit](https://yuvvalhushcoder.github.io/bit-by-bit/) · [Try the calculator](https://yuvvalhushcoder.github.io/calculator/) · [DOM exercise](https://yuvvalhushcoder.github.io/js-mode-on/)
 
 | Project | What to look for |
 | --- | --- |
