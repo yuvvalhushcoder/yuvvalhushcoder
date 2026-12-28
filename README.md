@@ -17,9 +17,13 @@ I build learning tools with **React, TypeScript and JavaScript**. I co-founded [
 
 **[Portfolio](https://yuvval-portfolio.vercel.app/)** · Try a Git merge in the browser and explore my projects and merged contributions. [View source](https://github.com/yuvvalhushcoder/Portfolio)
 
+**[GitQuest](https://gitquest-three.vercel.app/)** · Learn Git through a simulated terminal, guided missions and a visual commit graph. Play the live demo.
+
+[Project case studies and verification guide](https://github.com/yuvvalhushcoder/Portfolio#selected-project-case-studies)
+
 ## Merged open-source contributions
 
-- [Musical Match Saga #714](https://github.com/hannahro15/Musical-Match-Saga/pull/714) — Fixed horizontal scrolling on the privacy page by letting long storage keys wrap on narrow screens.
+- [Musical Match Saga #714](https://github.com/hannahro15/Musical-Match-Saga/pull/714) — Fixed horizontal scrolling on the privacy page by letting long storage keys wrap on narrow screens. Verified at 320px; all 786 tests passed.
 - [Primordial #33](https://github.com/kroy3/primordial-app/pull/33) — Made the fallback message easier to read when JavaScript is disabled.
 - [Stopdeck #8](https://github.com/tohar241/stopdeck/pull/8) — Built a responsive gradient banner example using CSS `clamp()` for spacing and typography.
 
