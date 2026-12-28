@@ -6,6 +6,8 @@ I build learning tools with **React, TypeScript and JavaScript**. I co-founded [
 
 ## Featured projects
 
+**Explore the code** · [Puzzle validation and saved progress](https://github.com/yuvvalhushcoder/bit-by-bit#how-edits-become-feedback) · [React state across two dialogs](https://github.com/yuvvalhushcoder/Portfolio#how-project-enquiries-work)
+
 | [Grind Arena](https://grindarena.vercel.app) | [RepoMind](https://repomind-gamma.vercel.app) |
 | --- | --- |
 | [![Grind Arena preview](https://github.com/user-attachments/assets/2827ccde-cc57-4a18-a254-6e034a6ec227)](https://grindarena.vercel.app) | [![RepoMind preview](https://github.com/user-attachments/assets/ee7d80d2-da6e-4a3a-b0a3-e1817f01bece)](https://repomind-gamma.vercel.app) |
