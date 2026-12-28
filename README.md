@@ -6,7 +6,7 @@ I build learning tools with **React, TypeScript and JavaScript**. I co-founded [
 
 ## Featured projects
 
-**Explore the code** · [Puzzle validation and saved progress](https://github.com/yuvvalhushcoder/bit-by-bit#how-edits-become-feedback) · [React state across two dialogs](https://github.com/yuvvalhushcoder/Portfolio#how-project-enquiries-work)
+**Explore the code** · [Puzzle validation and saved progress](https://github.com/yuvvalhushcoder/bit-by-bit#how-edits-become-feedback) · [Interactive Git merge demo](https://github.com/yuvvalhushcoder/Portfolio/blob/main/index.html)
 
 | [Grind Arena](https://grindarena.vercel.app) | [RepoMind](https://repomind-gamma.vercel.app) |
 | --- | --- |
@@ -15,7 +15,7 @@ I build learning tools with **React, TypeScript and JavaScript**. I co-founded [
 
 **[Bit by Bit](https://yuvvalhushcoder.github.io/bit-by-bit/)** · Solve 40 CSS and JavaScript puzzles with syntax checks and saved progress. [View source](https://github.com/yuvvalhushcoder/bit-by-bit)
 
-**[Portfolio](https://yuvval-portfolio.vercel.app/)** · Explore my projects through animated pages built with React and TypeScript. [View source](https://github.com/yuvvalhushcoder/Portfolio)
+**[Portfolio](https://yuvval-portfolio.vercel.app/)** · Try a Git merge in the browser and explore my projects and merged contributions. [View source](https://github.com/yuvvalhushcoder/Portfolio)
 
 ## Merged open-source contributions
 
@@ -46,4 +46,4 @@ Compare possible career paths and explore how different choices could shape a fu
 
 I lead logistics for the Trinetra Tech Club. I’m learning how to test React interfaces and practising data structures in Java.
 
-[LeetCode](https://leetcode.com/u/yuvvalhushcoder/) · [Codeforces](https://codeforces.com/profile/yuvvalbhasin) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yuvvalbham63d)
+[LeetCode](https://leetcode.com/u/Iamsoftboy/) · [CodeChef](https://www.codechef.com/users/zany_ants_66) · [Codeforces](https://codeforces.com/profile/yuvvalbhasin) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yuvvalbham63d)
